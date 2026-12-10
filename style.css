@@ -48,8 +48,9 @@
         border-bottom: 1px solid var(--line);
       }
       .header-in { display: flex; align-items: center; gap: 16px; min-height: 64px; }
-      .brand { font-family: Poppins, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: -.02em; text-decoration: none; line-height: 1.05; }
-      .brand span { color: var(--pink); }
+      .brand { display: flex; align-items: center; gap: 10px; font-family: Poppins, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: -.02em; text-decoration: none; line-height: 1.05; }
+      .brand-logo { height: 52px; width: auto; display: block; }
+      .brand-text span { color: var(--pink); }
       .brand small { display: block; font-family: Inter, sans-serif; font-weight: 600; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-faint); }
       nav.main { margin-left: auto; display: none; gap: 4px; }
       nav.main a { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink-soft); padding: 10px 12px; border-radius: 999px; }
